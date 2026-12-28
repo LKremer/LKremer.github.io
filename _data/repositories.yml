@@ -1,10 +1,40 @@
-github_users:
-  - LKremer
-
-github_repos:
-  - anders-biostat/MethSCAn
-  - LKremer/ggpointdensity
-  - LKremer/CAFE_fig
-  - LKremer/showTree
-  - LKremer/MSA_trimmer
-  - ursgal/ursgal
+# Public counts from the GitHub REST API.
+updated: "2026-12-29"
+profile:
+  username: LKremer
+  public_repos: 29
+  followers: 70
+  following: 33
+  # Sum of stars on all public repositories owned by LKremer.
+  total_stars: 598
+repositories:
+  - name: anders-biostat/MethSCAn
+    description: Python toolkit and command-line interface for analyzing single-cell DNA methylation data.
+    language: Python
+    stars: 22
+    forks: 8
+  - name: LKremer/ggpointdensity
+    description: ggplot2 geom that colors scatterplot points by their local density.
+    language: R
+    stars: 457
+    forks: 26
+  - name: LKremer/CAFE_fig
+    description: Extracts and visualizes results from CAFE gene family evolution analyses.
+    language: Python
+    stars: 66
+    forks: 17
+  - name: LKremer/showTree
+    description: Visualizes a gene family’s phylogeny, protein sequences, and protein domains in one figure.
+    language: Python
+    stars: 31
+    forks: 8
+  - name: LKremer/MSA_trimmer
+    description: Removes poorly aligned regions from multiple sequence alignments.
+    language: Python
+    stars: 17
+    forks: 2
+  - name: ursgal/ursgal
+    description: Python module that unifies bottom-up proteomics tools for large-scale analysis.
+    language: Python
+    stars: 46
+    forks: 29

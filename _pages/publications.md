@@ -7,19 +7,14 @@ nav: true
 nav_order: 1
 ---
 
-<!-- _pages/publications.md -->
+[Google Scholar](https://scholar.google.com/citations?user=WhS7BjkAAAAJ) metrics as of December 28, 2026
 
-<!-- Bibsearch Feature -->
+- Citations: 1,596
+- h-index: 12
+- i10-index: 12
 
-Publication stats according to [Google Scholar](https://scholar.google.de/citations?user=WhS7BjkAAAAJ) as of January 2025:
-- Citations: 1222  
-- h-index: 11  
-- i10-index: 11  
+Select a publication image to zoom in.
 
-Publications in reversed chronological order:  
-(⬇ Click on a preview image to zoom in 🔎)
-
-<!-- _pages/publications.md -->
 <div class="publications">
 
 {% bibliography -f {{ site.scholar.bibliography }} %}
